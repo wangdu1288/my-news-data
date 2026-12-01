@@ -1,5 +1,20 @@
 [
     {
+        "title": "【美国】美援署档案曝光引发对工作人员及海外伙伴遭 targeting 的担忧",
+        "body": "美国国际开发署（USAID）相关文档的公开引发了广泛关切，记录中暴露的关联关系可能导致其现任及前任联邦雇员以及海外合作伙伴面临潜在风险。倡导者指出，这些公开记录可能会危及海外公民社会组织及LGBTQIA+群体的安全。目前，现任和前任联邦雇员正紧急行动，向相关联系人发出警示，以应对可能出现的定向打击。\n\n链接: https://www.nextgov.com/digital-government/2026/12/release-usaid-files-raises-fears-staff-and-overseas-partners-may-be-targeted/417481/",
+        "date": "2026-12-02 06:18:44+08:00"
+    },
+    {
+        "title": "【美国】中国公民迪金因充当未注册外国代理人被起诉",
+        "body": "美国大陪审团近日对一名中国公民迪金（Di Jin）提起诉讼，指控其作为未注册的外国代理人，并对联邦机构做出虚假陈述。指控称，迪金于9月在底特律机场被美国海关和边境保护局（CBP）截获，涉嫌在2022年至2026年9月期间受中国政府指派，以北京某智库为掩护，接触并打探现任或前任美国政府官员的情报。美国东部密歇根地区检察官Jerome F. Gorgon及联邦调查局（FBI）表示，此举旨在揭露并打击外国敌对势力在美国境内进行的非法情报活动，维护国家安全与民主制度。\n\n链接: https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+        "date": "2026-12-02 06:20:15+08:00"
+    },
+    {
+        "title": "【美国】AWS发布新工具与开源模型，深化企业级AI应用",
+        "body": "在2026年AWS Re:Invent大会上，亚马逊云服务（AWS）推出一系列旨在优化AI代理（Agents）执行效率的新工具。其中，\"AWS Context\"通过为AI代理提供共享的业务运作地图，解决了代理间信息孤岛问题，使其能更准确地理解企业流程。同时，AWS推出了名为\"Greenlight\"的安全机制，该机制利用自动化推理技术强制执行预设规则，确保AI代理的行为符合企业合规性要求。此外，亚马逊还发布了名为\"Ergo\"的开放权重代码模型，进一步支持开发者在代码生成领域的应用。\n\n链接: https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/",
+        "date": "2026-12-02 06:10:57+08:00"
+    },
+    {
         "title": "【英国】英国政府称AI试点测试发现1300多个系统安全漏洞",
         "body": "英国文化、媒体和体育部表示，政府使用人工智能工具测试网络防御的试点项目“Project Dromos”在18个政府部门中发现了超过1300个安全漏洞。报告指出，其中一项缺陷可能导致外部人员在未指明的政府数字服务上运行恶意代码。部门发言人确认，试点中发现的所有关键弱点均已修复，且没有证据显示这些漏洞曾被利用。此外，政府将额外拨款2400万英镑以扩大AI网络防御的应用范围。此前，英国首相安迪·伯纳姆曾表示，有迹象显示英国就业与养老金部遭受的网络攻击是借助AI工具实施的，并下令对政府网络防御措施进行审查。\n\n链接: https://www.channelnewsasia.com/business/uk-says-ai-trial-found-more-1300-security-flaws-in-government-systems-6597096",
         "date": "2026-12-02 05:56:58+08:00"
@@ -4983,20 +4998,5 @@
         "title": "【委内瑞拉】马杜罗儿子在加拉加斯为获释后的父亲举办64岁生日庆祝",
         "body": "委内瑞拉前总统尼古拉斯·马杜罗在美国联邦拘留设施中迎来64岁生日，此前他已被捕。他的儿子在加拉加斯领导了生日庆祝活动，并转达了父亲的信息，呼吁支持者保持团结。\n\n链接: https://www.aljazeera.com/video/newsfeed/2026/11/25/maduro-turns-64-behind-bars-son-leads-celebrations-in-caracas?traffic_source=rss",
         "date": "2026-11-26 02:45:25+08:00"
-    },
-    {
-        "title": "【澳大利亚】西澳年轻导演获社区居民支持拍摄恐怖西部片",
-        "body": "澳大利亚西澳大利亚州26岁的自学成才导演兼摄影师艾米莉·洛（Emilie Lowe）在社交媒体上寻求支持拍摄新西部片《Dead Centre》后，得到了当地社区的热烈响应。该片以现代为背景，在8月和9月期间于托迪（Toodyay）、约克（York）等地取景，主要依靠独立资金和社区捐赠维持制作。社区居民不仅提供了拍摄地点，还捐赠了手工牛仔帽、旧车、道具、服装以及包括袋鼠和牛头在内的动物骨骼收藏。其中，一家家族经营的宠物寄养机构分享了其动物骨骼收藏，两位帽匠公司为角色制作了具有独特剧情功能的手绘牛仔帽。洛的团队中女性成员占比近70%，她希望通过此举在传统男性主导的电影行业中创造更多女性就业机会。该片由洛的珀斯公司 Salt and Honey Productions 制作，目前拍摄已完成，她正在众筹资金以支付后期制作成本，计划于明年年初上映。\n\n链接: https://www.smh.com.au/national/western-australia/wa-residents-rally-behind-filmmaker-to-bring-wheatbelt-horror-western-to-big-screen-20261126-p61h8y.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-        "date": "2026-11-26 02:31:59+08:00"
-    },
-    {
-        "title": "【巴布亚新几内亚】中部省州长卢菲娜·彼得表示支持布干维尔独立公投结果",
-        "body": "巴布亚新几内亚中部省州长兼基督教民主党议会领袖卢菲娜·彼得（Rufina Peter）宣布，尽管其所属政党倾向于将布干维尔保留在统一的巴布亚新几内亚主权之下，但她将在议会投票时支持布干维尔2019年独立公投的结果。\n\n链接: https://www.postcourier.com.pg/central-governor-i-will-support-bougainville-referendum/",
-        "date": "2026-11-26 02:34:26+08:00"
-    },
-    {
-        "title": "【美国】FCC批准SpaceX部署百万颗卫星构建太空数据中心",
-        "body": "美国联邦通信委员会（FCC）于11月25日正式授权埃隆·马斯克的SpaceX公司部署多达100万颗卫星，以创建名为“Starmind”的太空数据中心星座。此举旨在满足人工智能计算需求急剧增长的要求。根据许可规定，SpaceX需在2033年11月前启动部署，2035年11月前完成10%（即10万颗）的部署，并在2038年11月前完成50%的部署。SpaceX指出，利用太空中近乎恒定的太阳能可以显着降低运营成本并减少环境足迹。尽管目前太空中仅有约1.7万颗卫星，且竞争对手亚马逊旗下的Leo卫星部门质疑其实现可能性，但FCC主席布伦丹·卡尔驳斥了此类批评，强调SpaceX在实际发射速度和频率上具有优势。该计划还依赖于SpaceX下一代可重复使用火箭“星舰”成本降低的预期。\n\n链接: https://www.channelnewsasia.com/business/us-authorizes-spacex-deploy-1-million-satellites-data-centers-in-space-6582471",
-        "date": "2026-11-26 02:36:49+08:00"
     }
 ]
