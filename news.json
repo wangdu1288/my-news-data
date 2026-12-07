@@ -1,5 +1,10 @@
 [
     {
+        "title": "【美国】维里信拟以65亿美元收购光纤宽带运营商Fidium",
+        "body": "维里信（Verizon）周一宣布，已达成一项65亿美元的协议，收购光纤宽带运营商Fidium。此外，该公司还宣布将以15亿美元从Array Digital Infrastructure手中收购覆盖98个市场的中频段无线频谱。维里信表示，这些交易将扩大其宽带覆盖范围和无线网络容量，收购Fidium是其达成覆盖4000万至5000万光纤家庭目标的一部分。Fidium（前身是Consolidated Communications）于2024年被私募股权公司Searchlight Capital Partners和加拿大不列颠哥伦比亚投资管理公司收购。此前，维里信今年早些时候完成了对Frontier Communications的200亿美元收购。随着SpaceX于10月收购低频段频谱以推进其运营商计划，美国传统无线巨头面临挑战，Fidium交易预计完成后，维里信的业务足迹将增加约250万个地点，包括13个州的200万个光纤位置，其中涵盖缅因州、新罕布什尔州、佛蒙特州、德克萨斯州和加利福尼亚州。\n\n链接: https://www.channelnewsasia.com/business/verizon-acquire-fiber-optic-broadband-operator-fidium-in-65-billion-deal-6617951",
+        "date": "2026-12-07 22:33:17+08:00"
+    },
+    {
         "title": "【美国】CrowdStrike 研究揭示单兵利用开源 AI 工具在 5 天内攻陷三家机构",
         "body": "CrowdStrike 发布的独家研究揭示，一名熟练的黑客利用开源 AI 工具及辅助框架（如 ARTEX），通过“人在回路”的方式在 5 天内攻陷了三家使用 Apereo 单点登录服务的组织。该攻击者主要利用未认证的 Spring 表达式语言注入漏洞，攻击呈现出机器高速执行与人工即时优化交替的特征，每次都比上一次更高效，包括在 74 分钟内完成逆向工程、横向移动及凭证窃取。研究指出，该攻击者很可能使用了基于中国开源模型 GLM 的定制版本，而非前沿 AI 模型。尽管 AI 加速了攻击速度，但 CrowdStrike 高级副总裁亚当·迈尔斯强调，这些攻击并未利用新型漏洞，而是加速了已知的暴力破解过程，因此通过良好的网络卫生、全面的环境可视化和及时修补漏洞，防御方仍能有效应对此类威胁。\n\n链接: https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
         "date": "2026-12-07 22:23:00+08:00"
@@ -4993,10 +4998,5 @@
         "title": "【美国】亚马逊称疑似朝鲜人员利用AI伪装身份求职近3900次",
         "body": "亚马逊首席信息安全官CJ·摩西（CJ Moses）透露，自2024年4月开始追踪以来，亚马逊已发现近3,900起疑似朝鲜特工试图通过直聘或合同工身份进入公司的尝试，该数字较一年前翻倍。摩西指出，这些申请人正利用人工智能生成独特的在线履历和社交档案，使得基于重复模式的检测变得更加困难。此外，他警告称，威胁行动者已开始使用AI代理自主发现零日漏洞，并可能通过类似Artex的工具进行攻击，这要求软件开发商在极短的时间窗口内修补已知漏洞。\n\n链接: https://www.nextgov.com/cybersecurity/2026/12/amazon-flags-nearly-3900-attempts-suspected-north-korean-operatives-land-jobs/417509/",
         "date": "2026-12-03 02:09:44+08:00"
-    },
-    {
-        "title": "【美国】AWS允许客户在本地设施部署Claude AI 有望提升联邦机构数据安全处理能力",
-        "body": "亚马逊云服务（AWS）与Anthropic公司宣布，客户现可在其自有数据中心内部署并运行Claude人工智能模型。此项在亚马逊re:Invent大会上发布的新服务“AI工厂”（AI Factories），由AWS负责安装和运营硬件设备，客户仅提供空间和电力，所有模型请求及响应均在本地处理。此举预计将为美国政府机构提供处理敏感非机密数据的新途径，尽管联邦客户的具体可用时间尚不明确。目前，政府机构已可通过通过安全审查的AWS GovCloud使用特定Claude模型，而新方案进一步支持本地化处理。尽管美国通用服务管理局（GSA）此前已与Anthropic达成合作并推出折扣，但联邦机构常因严格的数据安全要求限制在公共AI平台使用敏感信息，新方案有望缓解此类限制。\n\n链接: https://www.nextgov.com/artificial-intelligence/2026/12/aws-brings-claude-site-customer-facilities-marking-potential-boost-federal-clients/417460/",
-        "date": "2026-12-03 02:12:15+08:00"
     }
 ]
