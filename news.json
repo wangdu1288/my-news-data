@@ -1,5 +1,10 @@
 [
     {
+        "title": "【新加坡】新加坡近期数据泄露事件涉AI自动攻击框架 警方锁定相关人员身份",
+        "body": "新加坡警察部队（SPF）与网络安全局（CSA）周日（12月27日）发布联合通告称，近期影响新加坡多家机构的连环数据泄露事件涉及人工智能（AI）赋能工具的运用，其中包括自主攻击框架（Agentic Offensive Frameworks, AOFs）。官方推测，部署这些工具的威胁行为者位于海外。\n\nSPF和CSA指出，AOFs是能够集成AI模型、智能体与网络安全软件的工具框架，例如ARTEX、CyberStrikeAI和Cairn。这类框架可自动化执行广泛的攻击活动，包括滥用默认或被盗凭证、扫描暴露系统、利用漏洞及配置错误、攻击系统设计与API弱点、在内部网络横向移动以及提取数据。虽然AOFs主要用于合法的网络安全测试，但网络犯罪分子可将其用于规划攻击串行、执行工具、分析结果并调整策略，从而以更快的速度和规模对多个目标实施攻击，并系统性寻找安全弱点。\n\n调查显示，犯罪分子在近期中主要使用了ARTEX等AOFs，利用其在公开资产中暴露的凭证或秘密、错误配置的系统和防护不足的互联网应用及API等基础安全弱点。新加坡警察部队表示，目前已确定可能与部分攻击有关的人员身份，并寻求相关外国执法部门的协助。鉴于新加坡国家网络安全威胁警戒级别已升至高度戒备状态，且9月至11月中旬报告的网络安全事件月均数量是1月至8月平均水平的三倍，个人数据保护委员会亦表示将加强对未妥善保护个人数据机构的执法力度。\n\n链接: https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+        "date": "2026-12-27 13:04:57+08:00"
+    },
+    {
         "title": "【以色列】以色列军方公布其袭击叙利亚南部目标画面",
         "body": "以色列军方于周日公布了一段视频画面，证实此次空袭在叙利亚南部击杀了一名向其军事哨所开火的个人。\n\n链接: https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
         "date": "2026-12-27 12:53:46+08:00"
@@ -4993,10 +4998,5 @@
         "title": "**【巴布亚新几内亚】博温维尔矿业投资公司完成北托恩地区首次现场勘探计划**",
         "body": "博温维尔矿业投资有限合伙公司（Bougainville Minerals Investment Limited, BMI）表示，其勘探团队与联络小组已抵达位于北博温维尔蒂普茨（Tinputz）的托雷（Tore）勘探现场，并完成了在博温维尔自治区勘探许可证EL08区域内北特奥普（North Teop）和北托雷（North Tore）的首个现场勘探计划。此次勘探活动的顺利推进标志着该公司在该地区的矿产资源评估工作迈出了重要一步。\n\n链接: https://www.postcourier.com.pg/geological-and-liaison-team-on-the-ground-at-the-tore-exploration-site-tinputz-north-bougainville/",
         "date": "2026-12-20 12:45:30+08:00"
-    },
-    {
-        "title": "【印度】两名印度海员在黑海油轮遭无人机袭击后获救",
-        "body": "印度驻罗马尼亚大使馆表示，上周五（2026年12月18日）一艘悬挂巴拿马国旗的油化货轮“ORIS SOFI”在黑海遭遇无人机袭击，船上两名印度海员目前安全。该使馆已收到船员的安全确认，并正与船东代理处协调，尽快签发必要的旅行文档以协助他们回国。使馆感谢罗马尼亚当局的快速救援行动，并强调正与罗方保持联系，为海员安全返回印度提供一切必要协助。新德里方面近期已就印度海员在冲突海域（包括西亚洲和黑海）袭击中的安全关切向联合国安理会提出交涉。\n\n链接: https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
-        "date": "2026-12-20 12:32:18+08:00"
     }
 ]
